@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 870" preserveAspectRatio="none">
+  <!-- Схема участка по образцу скриншота владельца (12.12.2026): кварталы полей,
+       река Урчан, дорога. Декоративная подложка — маркеры постов рисует приложение. -->
+  <rect width="950" height="870" fill="#f4f3f0"/>
+  <polygon points="0,0 210,0 180,120 120,300 60,470 0,620" fill="#dcead2"/>
+  <polygon points="210,0 950,0 950,90 700,60 420,25" fill="#dcead2"/>
+  <polygon points="0,620 950,700 950,870 0,870" fill="#e7f0dc"/>
+  <polygon points="760,300 950,280 950,640 800,620" fill="#dcead2"/>
+  <polygon points="230,120 470,55 590,300 420,400 250,380 190,220" fill="#c9e3b8"/>
+  <polygon points="250,395 430,420 690,340 700,560 520,620 330,570" fill="#c9e3b8"/>
+  <polygon points="360,600 540,640 740,600 760,780 520,830 380,770" fill="#c9e3b8"/>
+  <path d="M150,90 C120,200 140,320 230,430 C320,540 380,640 430,870" fill="none" stroke="#a9c8e6" stroke-width="10" stroke-linecap="round"/>
+  <path d="M95,0 C110,140 90,300 150,470 C200,600 260,720 330,870" fill="none" stroke="#c9ccd1" stroke-width="16" stroke-linecap="round"/>
+  <path d="M470,410 L700,330" stroke="#e3e3df" stroke-width="4"/>
+  <path d="M330,560 L700,580" stroke="#e3e3df" stroke-width="4"/>
+</svg>
